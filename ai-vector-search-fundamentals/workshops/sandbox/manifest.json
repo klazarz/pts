@@ -46,7 +46,7 @@
             "filename": "../../6-apex_demo/apex_demo.md"
         },
         {
-            "title": "Lab 6: Retrieval Augmented Generation",
+            "title": "Lab 6: Retrieval Augmented Generation (RAG)",
             "description": "Understanding Retrieval Augmented Generation",
             "type": "sandbox",
             "filename": "../../rag/rag.md"
